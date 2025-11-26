@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DEMO: Fake Login (Inert)</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f3f4f6; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; }
+    .card { background:white; padding:28px; border-radius:10px; width:360px; box-shadow:0 6px 20px rgba(0,0,0,0.08); position:relative; }
+    h1 { font-size:20px; margin:0 0 12px; }
+    label { display:block; font-size:13px; margin-top:10px; color:#333; }
+    input { width:100%; padding:10px; margin-top:6px; border-radius:6px; border:1px solid #d1d5db; background:#f9fafb; color:#6b7280; }
+    button { margin-top:14px; width:100%; padding:10px; border-radius:8px; border:0; background:#9ca3af; color:white; cursor:not-allowed; }
+    .warning { font-size:12px; color:#b91c1c; margin-top:12px; }
+    .watermark { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none; opacity:0.08; font-size:48px; transform:rotate(-25deg); color:#000; user-select:none; }
+    .meta { font-size:12px; color:#374151; margin-top:8px; }
+  </style>
+</head>
+<body>
+  <div class="card" aria-hidden="false">
+    <div class="watermark">DEMO — NOT REAL</div>
+    <h1>Sign in to Example Service</h1>
+
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="you@example.com" disabled />
+
+    <label for="pass">Password</label>
+    <input id="pass" type="password" placeholder="••••••••" disabled />
+
+    <button disabled>Sign in</button>
+
+    <div class="warning">
+      This page is a visual demonstration only. It is intentionally non-functional and will NOT send or store any information.
+    </div>
+
+    <div class="meta">
+      Use this demo only to learn what suspicious pages might look like. Never enter real credentials on unfamiliar pages.
+    </div>
+  </div>
+</body>
+</html>
